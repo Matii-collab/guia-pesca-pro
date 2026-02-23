@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Guía Argentina de Pesca PRO</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>🎣 Guía Argentina de Pesca PRO</h1>
+
+  <p>Sistema Experto Argentino</p>
+
+</header>
+
+<!-- Peces SVG animados -->
+
+<div class="water">
+
+  <svg class="fish-svg f1" viewBox="0 0 100 50">
+
+    <ellipse cx="50" cy="25" rx="30" ry="15" fill="#4da6ff"/>
+
+    <polygon points="80,25 100,10 100,40" fill="#3399ff"/>
+
+    <circle cx="35" cy="20" r="3" fill="white"/>
+
+  </svg>
+
+  <svg class="fish-svg f2" viewBox="0 0 100 50">
+
+    <ellipse cx="50" cy="25" rx="28" ry="14" fill="#66cc99"/>
+
+    <polygon points="80,25 100,10 100,40" fill="#33aa77"/>
+
+    <circle cx="35" cy="20" r="3" fill="white"/>
+
+  </svg>
+
+</div>
+
+<section>
+
+  <h2>🌡️ Clima estimado</h2>
+
+  <p id="clima"></p>
+
+</section>
+
+<section>
+
+  <h2>🌙 Calendario Lunar</h2>
+
+  <p id="luna"></p>
+
+</section>
+
+<section>
+
+  <h2>🤖 Asistente Virtual</h2>
+
+  <div id="chatBox"></div>
+
+  <input id="userInput" placeholder="Preguntame sobre pesca..." />
+
+  <button onclick="enviar()">Enviar</button>
+
+</section>
+
+<section>
+
+  <h2>🎣 Calculadora de Anzuelo</h2>
+
+  <select id="pezSelect">
+
+    <option>Pejerrey</option>
+
+    <option>Carpa</option>
+
+    <option>Bagre</option>
+
+    <option>Tararira</option>
+
+    <option>Boga</option>
+
+  </select>
+
+  <select id="tamSelect">
+
+    <option>Chico</option>
+
+    <option>Mediano</option>
+
+    <option>Grande</option>
+
+  </select>
+
+  <button onclick="calcular()">Calcular</button>
+
+  <p id="resultado"></p>
+
+</section>
+
+<section>
+
+  <h2>🧵 Nylon vs Multifilamento</h2>
+
+  <div class="card">
+
+    <b>Nylon:</b> Más elástico, ideal 0.25–0.35 mm.
+
+  </div>
+
+  <div class="card">
+
+    <b>Multifilamento:</b> Más resistencia y sensibilidad, 15–30 lb.
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>🐟 Especies</h2>
+
+  <div id="pecesContainer" class="grid"></div>
+
+</section>
+
+<section>
+
+  <h2>🎮 Mini Juego</h2>
+
+  <div id="gameArea">
+
+    <div id="fish">🐟</div>
+
+  </div>
+
+  <p>Puntaje: <span id="score">0</span></p>
+
+</section>
+
+<footer>
+
+  © 2026 Guía Argentina de Pesca PRO 🎣
+
+</footer>
+
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
